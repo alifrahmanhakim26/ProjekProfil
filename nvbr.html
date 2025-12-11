@@ -1,0 +1,79 @@
+<html>
+	<head>
+		<title>Latihan Navbar</title>
+		
+		<style>
+			.navbar {
+				position: flex;
+				widht: 100%
+				color: clay;
+				background-color: grey;
+				height: 60px;
+				display: flex;
+				top: 0;
+				box-sizing: border-box;
+				z-index: 1000;
+				align-items: center;
+				justify-content: space-between;
+			}
+			.nav-links {
+				list-style: none;
+				display: flex;
+				gap: 25px;
+				margin-right: 50px;
+			}
+			.nav-links li a {
+				color: #f4f4f9;
+				text-decoration: none;
+				font-size: 17px;
+				transition: 0.3s;
+				
+				background-color: black;
+				color: white;
+				padding: 10px 20px;
+				border-radius: 15px;
+			}
+			
+			.nav-links li a:hover {
+				background-color: white;
+				color: blue;
+			}
+			#content {
+				padding: 80px 20px;
+				background: linear-gradient( 135deg, #6a5af9, #5ac8fa);
+				color: white;
+				box-shadow: 0 5px 15px rgba(0,0,0,15);
+			}
+			.logo {
+				color: white;
+				text-shadow: 0 0 7px #c2f6ff; 0 0 21px #c2f6ff;
+				margin-left: 10px;
+				font-size: 21px;
+				font-weight: bold;
+				background-color: #c2f6ff;
+				border-radius: 50%
+				
+			}
+		</style>
+		
+	</head>
+	<body>
+		<nav class="navbar">
+		<div class="logo">
+			AI
+		</div>
+		
+			<ul class="nav-links">
+			<li><a href="#">Beranda</a></li>
+			<li><a href="../../Latihan4/profilku.html">Profil</a></li>
+			<li><a href="#">Kontak</a></li>
+			<li><a href="#">Data Pengunjung</a></li>
+			</ul>
+		</nav>
+		<section id="content">
+			<h1>Selamat Datang!</h1>
+			<p>Semoga Menikmati Web Saya...</p>
+		</section>
+		
+	</body>
+</html>
